@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+.top {
+    overflow: hidden;
+    height: 60%;
+}
+
+.top .left {
+    float: left;
+    width: 30%;
+    height: 100%;
+    background: lightsteelblue;
+    font-size: 50px;
+    line-height: 60vh;
+}
+
+.top .right {
+    float: left;
+    width: 70%;
+    height: 100%;
+    background: lightblue;
+    font-size: 50px;
+    line-height: 60vh;
+}
+
+.middle {
+    height: 20%;
+    background: steelblue;
+    font-size: 50px;
+    line-height: 20vh;
+}
+
+.bottom {
+    height: 20%;
+    background: khaki;
+    font-size: 50px;
+    line-height: 20vh;
+}
